@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .header {
+            display: grid;
+            grid-template-columns: 250px 250px;
+            justify-content: space-between;
+            background-color: black;
+            align-items: center;
+            padding: 4px;
+        }
+
+        .left-section {
+            font-size: 11px;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        .left-section a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        .right-section {}
+
+        .right-section a {
+            text-decoration: none;
+            color: white;
+            font-size: 13px;
+        }
+
+        .numbers {
+            margin-left: 20px;
+        }
+
+        .nav-bar {
+            display: flex;
+            position: sticky;
+            top: 0;
+            left: 0;
+            right: 0;
+        }
+
+        .section-one {
+            width: 130px;
+            margin-left: 25px;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .section-two {
+            width: 500px;
+            align-items: center;
+
+        }
+
+        .section-three {
+            flex: 1;
+        }
+
+        .links {
+            display: flex;
+            /* justify-content: space-between; */
+            margin-right: 10px;
+            margin-left: -55px;
+        }
+
+        .links li {
+            list-style: none;
+            padding-left: 40px;
+            font-size: 15px;
+        }
+
+        .links li a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        .login-btn {
+            font-size: 14px;
+            margin-left: 205px;
+            font-weight: bold;
+            background-color: transparent;
+            border: none;
+
+        }
+
+        .create-account-btn {
+            padding: 8px;
+            background-color: black;
+            color: white;
+            font-weight: bold;
+            border-radius: 4px;
+
+        }
+
+        .create-account-btn:hover {
+            transform: scale(1.02);
+            transition: 0.15s;
+        }
+
+        .nav-bar {
+            margin-top: 9px;
+            align-items: center;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 720px 280px;
+            justify-content: space-between;
+            margin-top: 95px;
+        }
+
+        .content-right {
+            margin-right: 50px;
+
+        }
+
+        .content-left {
+            margin-left: 60px;
+
+        }
+
+        .para-one {
+            color: #000000E6;
+            color-scheme: light;
+            margin-bottom: 10px;
+        }
+
+        .para-two {
+            color: rgba(0, 0, 0, 0.9);
+            color-scheme: light;
+            margin-top: 10px;
+            font-size: 18px;
+            letter-spacing: -0.72px;
+            line-height: 25.2px;
+        }
+
+        .head-one {
+            color: rgba(0, 0, 0, 0.9);
+            font-size: 56px;
+            font-weight: 300;
+            letter-spacing: -2.24px;
+            line-height: 60px;
+        }
+
+        .create-account-btn2 {
+            padding: 13px;
+            background-color: black;
+            color: white;
+            font-weight: bold;
+            border-radius: 2px;
+            margin-left: 2px;
+            margin-top: 115px;
+            margin-bottom: 15px;
+        }
+
+        .create-account-btn2 a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .credit {
+            color: rgba(0, 0, 0, 0.6);
+            color-scheme: light;
+            font-size: 14px;
+            width: 200px;
+            letter-spacing: -0.56px;
+            line-height: 15.4px;
+        }
+
+        .images {
+            display: grid;
+            grid-template-columns: 150px 150px 150px 150px 150px 150px 1fr 1fr;
+            align-items: center;
+            align-content: center;
+            margin-top: 40px;
+            font-size: 100px;
+            /* animation: drive 6s ease-in-out 5s infinite both reverse; */
+            
+        }
+
+        .google-img {
+            margin-top: 5px
+        }
+
+        .new-balance1 {
+            color: black;
+        }
+
+        @keyframes drive{
+            from{
+                transform: translateX(0px)
+            }
+
+            to{
+                    transform: translateX(100vh)
+            }
+
+        }
+        .video-container{
+            width: 85vw;
+            height: 110vh;
+            position: relative;
+            justify-self: center;
+            align-items: center;
+            border-radius: 20px;
+            margin-top: 20px;
+            
+        }
+        .musicbed-video{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        .video-title{
+            position: absolute;
+            top: 10;
+            z-index: 2; 
+            top: 58%;
+            left: 0%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 120px;
+            align-items: end;
+            border: none;
+            background:linear-gradient(to top,rgba(0,0,0,0.7), rgba(0,0,0,0.0));
+            padding: 25px;
+            border-radius: 20px;
+        }
+
+        .video-title h2{
+            position: absolute;
+            top: 0;
+            color: white;
+            width: 500px;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+            margin-left: 10px;
+
+        }
+        .video-title p{
+            margin-top:120px;
+            color: white;
+            margin-left: 10px;
+        }
+        .other-info h4{
+            color: white;
+            margin-bottom: 10px;
+            font-size: 20px;
+            font-weight: 500;
+        }
+        .video-btn{
+            padding: 10px 20px;
+        }
+        .video-btn a{
+            text-decoration: none;
+            color: black;
+            border: none;
+        }
+        nav{
+            position: sticky;
+            top: 0px;
+            background-color: white;
+            z-index: 4;
+            padding-top: 3px;
+            padding-bottom: 5px;
+            align-items: center;
+        }
+        .after-btn-text{
+            color: white;
+            /* z-index: ; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+
+        <div class="left-section"><a href="">MUSICBED | FILMSUPPLY | STILLS</a></div>
+        <div class="right-section"><a href="">Contact Us
+                <span class="numbers">(800) 380-8154</span></a></div>
+    </div>
+
+    <nav>
+        <div class="nav-bar">
+            <div class="section-one">
+                MUSICBED
+            </div>
+            <div class="section-two">
+                <ul class="links">
+                    <li><a href="">Song</a></li>
+                    <li><a href="">Sounds</a></li>
+                    <li><a href="">Playlists</a></li>
+                    <li><a href="">Pricing</a></li>
+                    <li><a href="">Enterprise</a></li>
+                </ul>
+            </div>
+
+            <div class="section-three">
+                <button class="login-btn">
+                    Login
+                </button>
+                <button class="create-account-btn"> Create Free Account</button>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="content">
+        <div class="content-left">
+            <p class="para-one">MUSIC LICENSING FOR FILM</p>
+            <h1 class="head-one">Highly curated music <br>and sound effects.
+            </h1>
+            <p class="para-two">Trusted by the worlds most in-demand agencies, filmmakers, and creatives, Musicbed is
+                the most curated collection of music and sound effects for advertising, TV, and film.</p>
+
+        </div>
+        <div class="content-right">
+            <button class="create-account-btn2">
+                <a href="">Create Free Account</a>
+            </button>
+            <p class="credit">No credit card required. Browse <br> the entire Musicbed collection.
+            </p>
+
+        </div>
+    </div>
+
+    <div class="images">
+        <div class="xbox">
+            <img class="xbox" src="images/xbox.png" alt="" width="40px">
+        </div>
+        <div class="google">
+            <img class="google-img" src="images/download (1).png" alt="" width="50px">
+        </div>
+        <div class="xxx">
+
+            <img class="xxx" src="images/xxx.png" alt="" width="60px">
+        </div>
+        <div class="sony">
+
+            <img class="sony" src="images/sony.png" alt="" width="70px">
+        </div>
+        <div class="new-balance">
+            <img class="new-balance1" src="images/new balance.png" alt="" width="50px" style="filter: saturate(0);">
+        </div>
+        <div class="tiger">
+            <img class="tiger" src="images/tiger.png" alt="" width="30px">
+        </div>
+        <div class="samsung" style="align-self: center;">
+            <img class="samsung" src="images/samsung.png" alt="" width="100px" style="filter: saturate(0); align-self: center;">
+        </div>
+        <div class="lincoln">
+            <img class="lincoln" src="images/lincoln.png" alt="" width="100px">
+        </div>
+    </div>
+
+        <div class="video-container">
+            <video  class="musicbed-video" src="video/Musicbed video.webm" autoplay muted loop></video>
+       
+            <div class="video-title">
+                <div>
+                <h2>Amplify the emotion <br> in every scene</h2>
+                <p>From music that carries emotion to sounds that set the atmosphere, everything on Musicbed is curated for its ability to help your story connect with your audience. With Musicbed, it’s curation over collection. Every time.</p>
+                </div>
+                <div class="other-info">
+                    <h4>70,000+ curated songs</h4>
+                    <h4>150,000+ premium sound effects</h4>
+                    <button class="video-btn"><a href="">Create Free Account</a></button>
+                </div>
+            </div>
+    </div>
+      
+    </section>
+
+    <section class="section-middle">
+        <h2>An exclusive collection with <br> unmatched curation.</h2>
+        <p>Experience unrivaled curation. From music that carries emotion to sounds that set the atmosphere, <br> everything on Musicbed is curated to help your story connect with your audience.</p>
+        <button class="middle-btn"><a href="">Create Free Account</a></button>
+    </section>
+
+    <div class="call-section">
+        <div class="content-call">
+            <p class="When">YOU KNOW IT WHEN YOU HEAR IT.</p>
+            <h3>In-demand artists <br> defining what’s next.</h3>
+            <p>We represent 1,500+ artists and composers from every corner of the <br> globe, each hand-picked for their ability to craft a deep, original, and cinematic feel.</p>
+            <button class="in-demand-btn"><a href="">CREATE FREE ACCOUNT</a></button>  
+        </div>
+        <div class="image-call">
+            <img class="in-demand" src="images/in-demand-img1.png" alt="">
+        </div>
+    </div>
+
+    <div class="call-section">
+         <div class="image-call" id="mod-one">
+            <img class="in-demand" src="images/imgi_10_unmatched-curation (2).png" alt="">
+        </div>
+        <div class="content-call" id="mod-two">
+            <p class="When">100% CURATED. 0% FILLER.</p>
+            <h3>Unmatched curation <br> for filmmakers.</h3>
+            <p>Our in-house team accepts less than 1% of artist submissions to <br> ensure a collection that’s curated to set the right emotion and <br> atmosphere for your film.</p>
+            <button class="in-demand-btn" id="mod-three"><a href="">CREATE FREE ACCOUNT</a></button>
+        </div>
+    </div>
+
+        <div class="call-section">
+        <div class="content-call">
+            <p class="When">DISCOVER SOMETHING NEW, EVERY TIME.</p>
+            <h3>New music and sound <br> effects added daily.</h3>
+            <p>Forget endless scrolling and generic filler. Our in-house team <br> handpicks every new song and sound effect, adding fresh, curated <br> music and sounds daily to keep your projects inspired.</p>
+            <button class="in-demand-btn"><a href="">CREATE FREE ACCOUNT</a></button>
+        </div>
+        <div class="image-call">
+            <img class="in-demand" src="images/new-music-img.png" alt="">
+        </div>
+    </div>
+</body>
+
+</html>

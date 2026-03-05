@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .anime{
+            background-color: rebeccapurple;
+            height: 10vh;
+            width: 20vh;
+            text-align: center;
+            align-content: center;
+            animation: anime 10s ease-in-out 0s infinite both reverse;
+        }
+
+        @keyframes anime {
+            from{
+                transform: translateX(-200px)
+            }
+            to{
+                transform:translateX(1200px);
+            }
+            }
+        
+    </style>
+</head>
+<body>
+    <div class="anime">
+        Move Me
+    </div>
+</body>
+</html>

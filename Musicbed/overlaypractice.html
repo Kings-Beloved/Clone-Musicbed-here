@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .container{
+        position: relative;
+        width: 500px;
+        height: 500px;
+      }
+      .images {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+
+      }
+      .overlay{
+        position: absolute;
+        z-index: 2;
+        color: white;
+        padding-left:50px ;
+      }
+    </style>
+</head>
+<body>
+   <div class="container">
+    <img class="images" src="images/dwayne-joe-Sp-7ybOTmsU-unsplash.jpg" alt="">
+    <div class="overlay">
+        <h1>Hello bro</h1>
+        <p>i'm trying to do textoverlay</p>
+    </div>
+   </div>
+   </body>
+</html>
